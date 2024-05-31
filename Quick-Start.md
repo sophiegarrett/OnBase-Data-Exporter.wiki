@@ -4,8 +4,7 @@
 This project requires [pillow](https://pypi.org/project/pillow/) and [XlsxWriter](https://pypi.org/project/XlsxWriter/) to run.
 
 To install pillow:  
-`python3 -m pip install --upgrade pip
-python3 -m pip install --upgrade Pillow`  
+`pip install pillow`  
 Detailed installation instructions for Pillow can be found [here](https://pillow.readthedocs.io/en/latest/installation/basic-installation.html).
 
 To install XlsxWriter:  
