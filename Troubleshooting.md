@@ -1,8 +1,9 @@
 ## File Extensions
 
-In the course of developing this project, I noticed a few things about file extensions.  
-The file extensions present in our data dump were pdf, PDF, jpg, jpeg, tiff, tif, TIF, png, ctx, csv, pub, ppt, pptx, xls, xlsx, doc, docx, gif, and txt.  
-Of these, only some of them (jpeg, tiff, png, tif, and TIF) had any documents containing multiple files.
+In the course of developing this project, I noticed a few things about file extensions.
+
+
+The file extensions present in our data dump were pdf, PDF, jpg, jpeg, tiff, tif, TIF, png, ctx, csv, pub, ppt, pptx, xls, xlsx, doc, docx, gif, and txt. Of these, only some of them (jpeg, tiff, png, tif, and TIF) had any documents containing multiple files.
 
 Because of this, the program is only set up to be able to combine those file types into single PDFs. It may work for some other types of image files; in theory, anything supported by Pillow should work, but I have not tested it. If you need to combine other file types, that functionality will have to be added to the program. I would be happy to assist with this; send me a message and I'll see what I can do!
 
