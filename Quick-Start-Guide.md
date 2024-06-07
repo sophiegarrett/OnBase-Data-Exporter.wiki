@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 ## Step 1: Install dependencies
 This project requires [pillow](https://pypi.org/project/pillow/) and [XlsxWriter](https://pypi.org/project/XlsxWriter/) to run.
 
