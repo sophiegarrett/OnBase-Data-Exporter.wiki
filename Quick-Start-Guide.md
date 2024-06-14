@@ -53,3 +53,5 @@ All other settings can be left with their default values.
 For more detailed information about configuration options, see [Configuration](https://github.com/sophiegarrett/OnBase-Data-Exporter/wiki/Configuration).
 
 ## Step 4: Run the program!
+
+You can run the program from the command line by first using `cd` to move to the project directory and then using `python main.py`.
