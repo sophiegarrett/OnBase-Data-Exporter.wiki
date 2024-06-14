@@ -51,8 +51,8 @@ Example: `combined_file_directory = C:\Users\SophieGarrett\OnBase Test Data\outp
 combined_file_directory =
 ```
 
-All other settings can be left with their default values or customized to your liking.
-
+### Other Settings
+All other settings can be left with their default values or customized to your liking.  
 For more detailed information about configuration options, see [Configuration](https://github.com/sophiegarrett/OnBase-Data-Exporter/wiki/Configuration).
 
 ## Step 4: Run the program!
