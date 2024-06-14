@@ -1,5 +1,8 @@
 ## Step 1: Install dependencies
-This project requires [pillow](https://pypi.org/project/pillow/) and [XlsxWriter](https://pypi.org/project/XlsxWriter/) to run.
+
+This project requires [Python](https://www.python.org/), [pillow](https://pypi.org/project/pillow/), and [XlsxWriter](https://pypi.org/project/XlsxWriter/) to run.
+
+To install Python: [Python Downloads](https://www.python.org/downloads/)
 
 To install pillow:  
 `pip install pillow`  
