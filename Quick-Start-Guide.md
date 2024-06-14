@@ -57,4 +57,5 @@ For more detailed information about configuration options, see [Configuration](h
 
 ## Step 4: Run the program!
 
-You can run the program from the command line by first using `cd` to move to the project directory and then using `python main.py`.
+You can run the program from the command line by first using `cd` to move to the project directory and then using  
+`python main.py`.
