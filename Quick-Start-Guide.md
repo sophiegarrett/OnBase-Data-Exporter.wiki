@@ -11,6 +11,8 @@ Detailed installation instructions for XlsxWriter can be found [here](https://xl
 
 ## Step 2: Clone the repository
 
+You can either clone the repository using Git or download the files from GitHub.
+
 ## Step 3: Edit configuration
 Before the program can run, a few edits to the config.ini file are required. Running the program without first changing these values will result in errors.
 
