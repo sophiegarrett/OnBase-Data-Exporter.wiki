@@ -1,6 +1,6 @@
 ## Dependency Versions
 
-This project was developed with XlsxWriter v3.2.0 and pillow v10.3.0. If you are having issues, it might be helpful to try reverting to those versions.  
+This project was developed using Python 3.12, XlsxWriter v3.2.0, and pillow v10.3.0. If you are having issues, it might be helpful to try reverting to those versions.  
 
 
 ## File Extensions
