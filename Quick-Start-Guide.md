@@ -12,7 +12,41 @@ Detailed installation instructions for XlsxWriter can be found [here](https://xl
 ## Step 2: Clone the repository
 
 ## Step 3: Edit configuration
-Before the program can run, a few edits to the config.ini file are required.
+Before the program can run, a few edits to the config.ini file are required. Running the program without first changing these values will result in errors.
+
+### data_directory
+Path to the directory (folder) containing files to be imported.  
+Example: `data_directory = C:\Users\SophieGarrett\OnBase Test Data\Files`
+```
+# Path to the directory (folder) containing files to be imported.
+data_directory =
+```
+
+### import_file_path
+Path to the OnBase data export text file.  
+Example: `import_file_path = C:\Users\SophieGarrett\OnBase Test Data\Disk Dump dip import as of 5-31-2024.txt`
+```
+# Path to the OnBase data export text file.
+import_file_path = 
+```
+
+### export_directory
+Path to the directory (folder) where export CSV and Excel files should be stored.  
+Example: `export_directory = C:\Users\SophieGarrett\OnBase Test Data\export`
+```
+# Path to the directory (folder) where export CSV and Excel files should be stored.
+export_directory =
+```
+
+### combined_file_directory
+Path to the directory (folder) where combined files should be stored.  
+Example: `combined_file_directory = C:\Users\SophieGarrett\OnBase Test Data\output_files`
+```
+# Path to the directory (folder) where combined files should be stored.
+combined_file_directory =
+```
+
+All other settings can be left with their default values.
 
 For more detailed information about configuration options, see [Configuration](https://github.com/sophiegarrett/OnBase-Data-Exporter/wiki/Configuration).
 
